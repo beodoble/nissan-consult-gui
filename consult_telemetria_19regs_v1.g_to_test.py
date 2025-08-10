@@ -6,6 +6,7 @@ from datetime import datetime
 import os
 
 
+
 # --- Parámetros de configuración global ---
 PORT = 'COM6'
 BAUDRATE = 9600
